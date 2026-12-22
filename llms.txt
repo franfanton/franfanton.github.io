@@ -23,7 +23,7 @@ I also own the parts around the code: I took over deploys and release notes at P
 
 ## Stack
 
-React, Node.js, AWS, Next.js, TypeScript, React Native, Expo, DynamoDB, GraphQL, Tailwind CSS, Jest, Claude Code
+React, Node.js, AWS, Next.js, TypeScript, React Native, Expo, Serverless, GraphQL, GitHub Actions, Jest, Claude Code
 
 ## Links
 

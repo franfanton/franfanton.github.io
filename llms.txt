@@ -1,0 +1,36 @@
+# Francisco Mauricio Fanton
+
+> Senior Full Stack Developer building React, Node.js and AWS serverless products
+
+I'm a Senior Full Stack Developer with 8+ years building web, mobile and serverless products for international clients in FinTech, eCommerce and aviation. I work across the whole stack: React and Next.js on the front, Node.js and AWS serverless on the back, React Native on mobile.
+
+I'm the person you want when production breaks. At NFTYDoor, a US FinTech, I unblocked 5,000+ loans stuck in production with idempotent DynamoDB migrations. At Puma, across 5 countries, I fixed live payment errors like an Apple Pay outage in the US checkout. And for airline cabin crews I was the only developer of 3 offline-first apps that sync on their own once the plane is back online.
+
+I also own the parts around the code: I took over deploys and release notes at Puma and presented the team's progress to the client in English. Right now I'm doing a Master's in AI Development and I build with Claude Code every day, spec-first, with tests and CI.
+
+## Experience
+
+- Senior Full Stack Developer · Airline (Spain), Crombie (Sep 2026 - Nov 2026)
+- Senior Full Stack Developer · NFTYDoor (FinTech, US), Crombie (Apr 2025 - Aug 2026)
+- Frontend Web Developer · Puma (global eCommerce), Crombie (Jun 2023 - Mar 2025)
+- Mobile Developer, Crombie (Oct 2020 - Jun 2023)
+- Full Stack Developer, Financiera Credifiar (Mar 2020 - Oct 2020)
+- Full Stack Developer & IT Support, Dirección Provincial de Vialidad (May 2018 - Dec 2019)
+
+## Projects
+
+- [rick-and-morty-episode-matcher](https://github.com/franfanton/rick-and-morty-episode-matcher): Pick 2 characters and see which episodes are only theirs and which they share. Built spec-first with Claude Code: a written spec, ADRs, TDD on the core logic, CI on every PR and all state in the URL.
+
+## Stack
+
+React, Node.js, AWS, Next.js, TypeScript, React Native, Expo, DynamoDB, GraphQL, Tailwind CSS, Jest, Claude Code
+
+## Links
+
+- English: https://franfanton.github.io/
+- Español: https://franfanton.github.io/es/
+- Email: franfanton92@gmail.com
+- LinkedIn: https://linkedin.com/in/franciscofanton
+- GitHub: https://github.com/franfanton
+- Download CV (en): https://franfanton.github.io/cv-francisco-mauricio-fanton-en.pdf
+- Download CV (es): https://franfanton.github.io/cv-francisco-mauricio-fanton-es.pdf
